@@ -90,6 +90,19 @@
   programs.waybar = {
     enable = true;
     systemd.enable = true;
+    # Zweiter Monitor (links): schlanke Leiste nur mit den Workspaces dieses Monitors
+    settings.side = {
+      layer = "top";
+      position = "top";
+      output = [ "DP-1" ];
+      height = 30;
+      margin-top = 8;
+      margin-left = 14;
+      margin-right = 14;
+      modules-left = [ "hyprland/workspaces" ];
+    };
+
+    # Hauptmonitor (rechts): volle Leiste
     settings.main = {
       layer = "top";
       position = "top";
