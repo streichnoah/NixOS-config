@@ -13,6 +13,7 @@
       "networkmanager"
       "video"
       "audio"
+      "dialout" # serielle Ports (/dev/ttyACM*, /dev/ttyUSB*), z. B. für arduino-cli
     ];
     # Passwort wird bei der Installation per `nixos-install` bzw. `passwd` gesetzt.
   };
