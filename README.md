@@ -34,9 +34,9 @@ docs/
 ## Täglicher Workflow
 
 ```bash
-cd ~/NixOS-config
+cd ~/projects/NixOS-config
 # Datei ändern, z. B. ein Paket in home/noah/dev.nix hinzufügen, dann:
-rebuild          # = sudo nixos-rebuild switch --flake ~/NixOS-config#nixos-pc
+rebuild          # = sudo nixos-rebuild switch --flake ~/projects/NixOS-config#nixos-pc
 git commit -am "add xyz" && git push
 
 update && rebuild   # alle Pakete aktualisieren (flake.lock), dann bauen

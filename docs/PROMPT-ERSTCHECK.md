@@ -1,7 +1,7 @@
 # Auftrag: Erst-Check, Fehlerbehebung und Personalisierung von nixos-pc
 
 Du arbeitest auf Noahs frisch installiertem NixOS-Desktop direkt in seinem Config-Repo
-(`~/NixOS-config`). Lies zuerst `CLAUDE.md`, `README.md` und `docs/INSTALL.md` vollständig. Dort
+(`~/projects/NixOS-config`). Lies zuerst `CLAUDE.md`, `README.md` und `docs/INSTALL.md` vollständig. Dort
 stehen Aufbau, Workflow, Stolperfallen und Sicherheitsregeln. Halte dich strikt daran.
 
 Kommuniziere auf Deutsch. Noah will Linux und Infrastructure-as-Code **lernen**: Erkläre bei jeder
