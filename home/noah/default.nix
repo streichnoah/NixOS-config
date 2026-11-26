@@ -11,6 +11,7 @@
     ./vscode.nix
     ./dev.nix
     ./apps.nix
+    ./phonebox.nix
   ];
 
   home = {
