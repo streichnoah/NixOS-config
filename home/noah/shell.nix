@@ -27,13 +27,13 @@
     };
 
     shellAliases = {
-      # NixOS-Workflow (Repo liegt unter ~/projects/NixOS-config)
-      rebuild = "sudo nixos-rebuild switch --flake ~/projects/NixOS-config#nixos-pc";
-      rebuild-test = "sudo nixos-rebuild test --flake ~/projects/NixOS-config#nixos-pc";
-      update = "nix flake update --flake ~/projects/NixOS-config";
+      # NixOS-Workflow (Repo liegt unter ~/projects/infrastructure/NixOS-config)
+      rebuild = "sudo nixos-rebuild switch --flake ~/projects/infrastructure/NixOS-config#nixos-pc";
+      rebuild-test = "sudo nixos-rebuild test --flake ~/projects/infrastructure/NixOS-config#nixos-pc";
+      update = "nix flake update --flake ~/projects/infrastructure/NixOS-config";
       cleanup = "sudo nix-collect-garbage --delete-older-than 14d";
       # Die .zshrc wird von Home Manager erzeugt (schreibgeschützt) -> hier bearbeiten
-      zshrc = "code ~/projects/NixOS-config/home/noah/shell.nix";
+      zshrc = "code ~/projects/infrastructure/NixOS-config/home/noah/shell.nix";
       r = "omz reload";
 
       # Git

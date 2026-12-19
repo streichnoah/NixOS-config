@@ -128,8 +128,8 @@ nixos-generate-config --root /mnt
 
 nix-shell -p git
 mkdir -p /mnt/home/noah
-git clone https://github.com/streichnoah/NixOS-config /mnt/home/noah/projects/NixOS-config
-cd /mnt/home/noah/projects/NixOS-config
+git clone https://github.com/streichnoah/NixOS-config /mnt/home/noah/projects/infrastructure/NixOS-config
+cd /mnt/home/noah/projects/infrastructure/NixOS-config
 
 cp /mnt/etc/nixos/hardware-configuration.nix hosts/nixos-pc/hardware-configuration.nix
 git add -A    # wichtig: Flakes sehen nur Dateien, die git kennt!
@@ -173,7 +173,7 @@ USB-Stick abziehen. Falls direkt Windows startet: im BIOS die Boot-Reihenfolge √
 Das Repo wurde als root geklont, also geh√∂rt es dir noch nicht:
 ```bash
 sudo chown -R noah:users ~/projects
-cd ~/projects/NixOS-config
+cd ~/projects/infrastructure/NixOS-config
 rebuild
 ```
 
