@@ -33,6 +33,7 @@
     ansible
     kubectl
     kubernetes-helm
+    kubeseal
     k9s
 
     # KI-Assistent im Terminal (`claude`), Login beim ersten Start über den Browser
